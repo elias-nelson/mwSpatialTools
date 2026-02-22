@@ -1,5 +1,5 @@
 Package: mwSpatialTools
-Title: What the Package Does (One Line, Title Case)
+Title: Spatial Data and Modeling Tools for Malawi
 Version: 0.0.0.9000
 Authors@R: 
     person(given = "Elias Nelson", 
@@ -7,7 +7,12 @@ Authors@R:
            email = "elkaundanc@gmail.com", 
            role = c("aut", "cre"),
            comment = c(ORCID = "0009-0001-4918-0888"))
-Description: What the package does (one paragraph).
+Description: Provides curated spatial datasets and utility functions 
+    for geographic analysis in Malawi. The package includes administrative 
+    boundaries, environmental layers, and helper tools designed to support 
+    spatial modeling, geostatistics, mapping, and reproducible research. 
+    Data are cleaned, standardized, and structured for immediate use 
+    with modern spatial workflows in R.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
